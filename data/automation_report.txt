@@ -1,0 +1,23 @@
+======================================================================
+FILE AUTOMATION REPORT
+======================================================================
+
+Generated: 2026-02-27 02:27:44
+Directory: /Users/adithyasaladi/Personal/Sessions/CU202602/PythonDemo/data
+
+SUMMARY
+----------------------------------------------------------------------
+Total Files Moved: 10
+
+FILES BY CATEGORY
+----------------------------------------------------------------------
+  • Audio: 1 files
+  • CSVs: 2 files
+  • Documents: 3 files
+  • Images: 2 files
+  • PDFs: 1 files
+  • Videos: 1 files
+
+======================================================================
+Automation completed successfully!
+======================================================================
